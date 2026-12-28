@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: rupeeguide
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/market/status
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production

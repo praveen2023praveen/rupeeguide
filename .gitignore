@@ -1,0 +1,18 @@
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+*.log
+
+# IDE folders
+.vs/
+.vscode/
+
+# Local user portfolio data (app auto-creates defaults on startup)
+data/app-data.json
+data/*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
